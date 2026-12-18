@@ -16,3 +16,6 @@ Pygments==2.21.0
 python-dotenv==1.2.4
 rich==15.0.0
 yarl==1.25.1
+
+duckdb==2.0.1
+lxml==6.2.1
